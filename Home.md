@@ -7,6 +7,6 @@ Welcome to the redlorry wiki!
 * Verify the DB connection works
 * Download eclipse
 * Download code base 
-* * Front end - requires node.js
-* * Back end - maven project. Some plugins in eclipse for svn connectors and maven integration
+** Front end - requires node.js
+** Back end - maven project. Some plugins in eclipse for svn connectors and maven integration
 
